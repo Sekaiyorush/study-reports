@@ -1,0 +1,12 @@
+{
+  "name": "study-reports",
+  "version": "1.0.0",
+  "description": "Research reports and study notes compiled by RITA for Earth",
+  "type": "module",
+  "scripts": {
+    "new": "echo 'Create new report in reports/'"
+  },
+  "keywords": ["research", "study", "notes", "learning"],
+  "author": "Earth & RITA 🦋",
+  "license": "MIT"
+}
